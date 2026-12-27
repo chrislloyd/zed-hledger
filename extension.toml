@@ -1,7 +1,7 @@
 id = "hledger"
 name = "hledger"
 description = "hledger/ledger plain-text accounting support."
-version = "0.0.3"
+version = "0.0.4"
 schema_version = 1
 authors = ["Chris Lloyd"]
 repository = "https://github.com/chrislloyd/zed-hledger"
@@ -9,20 +9,20 @@ languages = ["languages/hledger", "languages/timeclock", "languages/timedot", "l
 
 [grammars.hledger]
 repository = "https://github.com/chrislloyd/tree-sitter-hledger"
-rev = "c7163ac06001800f9243857c1cf7adcea39cf70b"
+rev = "f1280ecdb24a6dddf25b4b6907e32ebfc506828a"
 path = "journal"
 
 [grammars.hledger_timeclock]
 repository = "https://github.com/chrislloyd/tree-sitter-hledger"
-rev = "c7163ac06001800f9243857c1cf7adcea39cf70b"
+rev = "f1280ecdb24a6dddf25b4b6907e32ebfc506828a"
 path = "timeclock"
 
 [grammars.hledger_timedot]
 repository = "https://github.com/chrislloyd/tree-sitter-hledger"
-rev = "c7163ac06001800f9243857c1cf7adcea39cf70b"
+rev = "f1280ecdb24a6dddf25b4b6907e32ebfc506828a"
 path = "timedot"
 
 [grammars.hledger_csv]
 repository = "https://github.com/chrislloyd/tree-sitter-hledger"
-rev = "c7163ac06001800f9243857c1cf7adcea39cf70b"
+rev = "f1280ecdb24a6dddf25b4b6907e32ebfc506828a"
 path = "csv"

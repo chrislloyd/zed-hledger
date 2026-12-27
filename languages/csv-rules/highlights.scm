@@ -1,37 +1,20 @@
+; Rules about the file
 [
-  "skip"
-  "fields"
-  "separator"
-  "newest-first"
-  "date-format"
-  "decimal-mark"
-  "date"
-  "date2"
-  "status"
-  "code"
-  "description"
-  "comment"
-  "account1"
-  "account2"
-  "amount"
-  "amount-in"
-  "amount-out"
-  "currency"
-  "balance"
-  "balance1"
-  "balance2"
-  "include"
-  "source"
-  "end"
+  "archive" "balance-type" "date-format" "decimal-mark" "dedup" "encoding"
+  "fields" "include" "intra-day-reversed" "newest-first" "separator" "skip"
+  "source" "timezone"
 ] @keyword
 
-[
-  "if"
-  "&"
-  "&!"
-] @keyword
+; Conditions
+[ "if" "ifs" "&" "&&" "!" "each row" "posting" ] @keyword
+(pattern) @string.regex
+(table_header) @property
+(table_row) @string
 
-"RULES" @keyword
+; hledger's fields, and what goes in them
+(field) @property
+(value) @string
+(reference) @variable
+(expression) @function
 
 (comment_line) @comment
-(csv_line) @string

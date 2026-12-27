@@ -1,7 +1,6 @@
-"i" @keyword
-"o" @keyword
+[ "i" "o" "b" "h" "O" ] @keyword
 
 (datetime) @number
-(content) @string
-(comment) @comment
-(comment_line) @comment
+(account) @property
+(description) @string
+[ (comment) (comment_line) ] @comment

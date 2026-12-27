@@ -2,5 +2,4 @@
 (description) @title
 (account) @property
 (quantity) @number
-(comment) @comment
-(comment_line) @comment
+[ (comment) (comment_line) ] @comment
